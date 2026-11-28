@@ -361,3 +361,16 @@ a:hover{
     border: 3px solid var(--color-septimo);/* le da color al contorno*/
 
 }
+
+/* Modo Oscuro */
+body.modoOscuro {
+    background-image:url(../images/wallpaperOscuro.jpg);
+}
+
+.lugarBotonOscuro {
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    height: 70px;
+    margin-top: 15px;
+}

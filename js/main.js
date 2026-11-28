@@ -112,10 +112,11 @@ if(Buscador){
 const mirarMas = document.getElementById("verMas");
 const botonVerMas = document.getElementById("verMasBoton");
 const mensajeBotonVerMas = document.getElementById("textoBotonVerMas");
-const textoEscrito = document.getElementById("textoBotonVerMas").textContent;
-mensajeBotonVerMas.textContent = ``
+
 
 if(mirarMas) {
+    const textoEscrito = document.getElementById("textoBotonVerMas").textContent;
+    mensajeBotonVerMas.textContent = ``
 
 botonVerMas.addEventListener("click", (event) => {
     if (botonVerMas.textContent === `Ver Más`) {
@@ -128,5 +129,30 @@ botonVerMas.addEventListener("click", (event) => {
         botonVerMas.textContent = `Ver Más`;// SOLÖ en este caso(no necesariamente,aprendizaje):El texto dentro de las "" debe ser igual al del html para ser funcional//
     }
     
+    
+})}
+
+/* Cambiar a modo Oscuro*/
+const botonOscuro = document.getElementById("botonOscurecer");
+
+if(botonOscuro) {
+
+    if(localStorage.getItem("modo") === "oscuro") {
+        document.body.classList.add("modoOscuro");
+        botonOscuro.textContent = `🌙`;
+        localStorage.setItem("modo", "oscuro")
+    }
+
+    botonOscuro.addEventListener("click", (event) => {
+        
+    if (botonOscuro.textContent === `☀️`) {
+        document.body.classList.add("modoOscuro");
+        botonOscuro.textContent = `🌙`;
+        localStorage.setItem("modo", "oscuro")
+    } else if (botonOscuro.textContent === `🌙`) {
+        document.body.classList.remove("modoOscuro");
+        botonOscuro.textContent = `☀️`;
+        localStorage.setItem("modo", "claro")
+    }
     
 })}
