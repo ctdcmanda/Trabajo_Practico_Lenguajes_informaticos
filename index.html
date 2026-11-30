@@ -9,6 +9,11 @@
     <meta name="description"
           content="El gran imperio carja, conoce a los carja y al sol en todo su esplendor" />
 
+    <script>
+        if (localStorage.getItem("modo") === "oscuro") {
+            document.documentElement.classList.add("modoOscuro");
+        }
+    </script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">

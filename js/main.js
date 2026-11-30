@@ -1,4 +1,27 @@
-/* formulario "Contacto" */
+/* Cambiar a modo Oscuro*/
+const botonOscuro = document.getElementById("botonOscurecer");
+
+if(botonOscuro) {
+
+    if(localStorage.getItem("modo") === "oscuro") {
+        document.documentElement.classList.add("modoOscuro");
+        botonOscuro.textContent = `🌙`;
+        localStorage.setItem("modo", "oscuro")
+    }
+
+    botonOscuro.addEventListener("click", (event) => {
+        
+    if (botonOscuro.textContent === `☀️`) {
+        document.documentElement.classList.add("modoOscuro");
+        botonOscuro.textContent = `🌙`;
+        localStorage.setItem("modo", "oscuro")
+    } else if (botonOscuro.textContent === `🌙`) {
+        document.documentElement.classList.remove("modoOscuro");
+        botonOscuro.textContent = `☀️`;
+        localStorage.setItem("modo", "claro")
+    }
+    
+})}/* formulario "Contacto" */
 const formulario = document.getElementById("form")
 const nombreform = document.getElementById("nombre")
 const mensaje = document.getElementById("mensaje")
@@ -132,27 +155,19 @@ botonVerMas.addEventListener("click", (event) => {
     
 })}
 
-/* Cambiar a modo Oscuro*/
-const botonOscuro = document.getElementById("botonOscurecer");
 
-if(botonOscuro) {
 
-    if(localStorage.getItem("modo") === "oscuro") {
-        document.body.classList.add("modoOscuro");
-        botonOscuro.textContent = `🌙`;
-        localStorage.setItem("modo", "oscuro")
-    }
+const volverAlTop = document.getElementById("botonVolver")
 
-    botonOscuro.addEventListener("click", (event) => {
-        
-    if (botonOscuro.textContent === `☀️`) {
-        document.body.classList.add("modoOscuro");
-        botonOscuro.textContent = `🌙`;
-        localStorage.setItem("modo", "oscuro")
-    } else if (botonOscuro.textContent === `🌙`) {
-        document.body.classList.remove("modoOscuro");
-        botonOscuro.textContent = `☀️`;
-        localStorage.setItem("modo", "claro")
-    }
-    
-})}
+if (volverAlTop) {
+    window.addEventListener("scroll", () => {
+
+
+        if (window.scrollY > 600) {
+            volverAlTop.style.display = "flex";
+        } else {
+            volverAlTop.style.display = "none";
+        }
+
+
+    })}
