@@ -145,10 +145,13 @@ botonVerMas.addEventListener("click", (event) => {
     if (botonVerMas.textContent === `Ver Más`) {
         event.preventDefault()
         mensajeBotonVerMas.textContent = textoEscrito;
+        mensajeBotonVerMas.classList.add("textoVisible");
+        mensajeBotonVerMas.classList.remove("textoOculto");
         botonVerMas.textContent = `Ocultar`;
     } else if (botonVerMas.textContent === `Ocultar`) {
         event.preventDefault()
-        mensajeBotonVerMas.textContent = ``;
+        mensajeBotonVerMas.classList.add("textoOculto");
+        mensajeBotonVerMas.classList.remove("textoVisible");
         botonVerMas.textContent = `Ver Más`;// SOLÖ en este caso(no necesariamente,aprendizaje):El texto dentro de las "" debe ser igual al del html para ser funcional//
     }
     

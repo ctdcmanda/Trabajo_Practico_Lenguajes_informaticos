@@ -411,3 +411,15 @@ outline: none;
 .mostrarTexto{
     max-height: 300px;
 }*/
+
+.textoOculto {
+    font-size: 1px;
+    visibility: hidden;
+    transition: font-size 2s ease, visibility 2s ease;
+}
+
+.textoVisible {
+    font-size: 30px;
+    visibility: visible;
+    transition: font-size 2s ease, visibility 2s ease;
+}
