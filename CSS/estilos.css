@@ -328,29 +328,34 @@ a:hover{
     border: 5px solid var(--color-texto);
     margin: 0 auto;
 }
-.producto {
+.producto {display: flex;
+    flex-direction: column;
     margin-bottom:3rem; /* salteado */
-    gap: 2rem; /* salteado lineas*/
-
+    color: var(--color-quinto);
     padding: 1rem;
-    align-items:center;
+    align-items:stretch;
     text-align: left;
     border-radius: 10px;
-    border: 2px solid var(--color-septimo);
+    border:0.2rem var(--color-septimo) solid,ridge;
     width:350px;
-    background-color: var(--color-terciario);
+    background-color: #00000030;
 }
+.producto ul {
+font-size: 1.8rem;
+list-style-type:decimal;
 
+}
 .precio {
-    background-color: var(--color-septimo);
+    margin-top: auto;
+    background: linear-gradient(350deg,rgb(128, 87, 0) 50%, var(--color-septimo)100% );
     border-radius: 10px;
     padding: 0.5rem;
 }
 
 .plan {
-    font-size: 25px;
+    font-size: 1.8rem;
 }
- button{
+button{
     font-size: larger;
     font-weight: 800;
     color: var(--color-quinto);
@@ -358,6 +363,10 @@ a:hover{
     border-bottom:var(--color-sexto) solid;
     border-radius: 5%;
     transition: 1.5s ease;
+}
+button:hover{
+  border-color: var(--color-sexto);
+
 }
 input{background-position-x: left;
 border-color: #fa6501;
@@ -377,10 +386,8 @@ input:focus {
 select{
     border-color: #d88148;
 }
-option:focus{
-outline: none;
 
-}
+
 .verMas { /* pertenece al boton de ver mas*/
     display: flex;
     margin: 0 auto;
@@ -400,17 +407,7 @@ outline: none;
     border-radius: 11%;
     border: 3px solid var(--color-septimo);/* le da color al contorno*/
 
-}/*
-#textoBotonVerMas{
-    opacity: 0;/* oculta el elemento,en este caso el texto
-    /*transition: opacity 3.6s ease; /* con opacity le dice en cuanto tiempo debe desaparecer el texto
-    overflow: hidden;
-    max-height: 0;
-
 }
-.mostrarTexto{
-    max-height: 300px;
-}*/
 
 .textoOculto {
     font-size: 1px;
