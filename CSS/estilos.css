@@ -423,3 +423,8 @@ outline: none;
     visibility: visible;
     transition: font-size 2s ease, visibility 2s ease;
 }
+
+.producto:hover {
+    background-color: var(--color-cuarto);
+    transition: background-color 1s ease;
+}
