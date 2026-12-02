@@ -1,13 +1,13 @@
 ﻿<!DOCTYPE html>
 
 <html lang="es" xmlns="http://www.w3.org/1999/xhtml">
+
 <head>
     <meta charset="utf-8" />
     <title>Visita Meridian - inicio</title>
     <meta name="viewport" content="width=device-width,initial-scale=1.0">
     <meta name="referrer" content="origin" />
-    <meta name="description"
-          content="El gran imperio carja, conoce a los carja y al sol en todo su esplendor" />
+    <meta name="description" content="El gran imperio carja, conoce a los carja y al sol en todo su esplendor" />
 
     <script>
         if (localStorage.getItem("modo") === "oscuro") {
@@ -17,51 +17,59 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
-    <link href="https://fonts.googleapis.com/css2?family=Italiana&family=Oswald:wght@200..700&display=swap" rel="stylesheet">
-    
-    
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <link href="https://fonts.googleapis.com/css2?family=Italiana&family=Oswald:wght@200..700&display=swap"
+        rel="stylesheet">
+
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
     <link rel="stylesheet" href="CSS/estilos.css" />
 </head>
+
 <body>
     <header>
-    
+
         <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
             <div class="container-fluid">
                 <a class="navbar-brand" href="#">Visita Meridian</a>
-                    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasDarkNavbar" aria-controls="offcanvasDarkNavbar" aria-label="Toggle navigation">
+                <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas"
+                    data-bs-target="#offcanvasDarkNavbar" aria-controls="offcanvasDarkNavbar"
+                    aria-label="Toggle navigation">
                     <span class="navbar-toggler-icon"></span>
-                    </button>
+                </button>
                 <div class="offcanvas offcanvas-end text-bg-dark" tabindex="-1" id="offcanvasDarkNavbar">
                     <div class="offcanvas-header">
                         <h5 class="offcanvas-title" id="offcanvasDarkNavbarLabel">Descubre más</h5>
-                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"
+                            aria-label="Close"></button>
                     </div>
                     <div class="offcanvas-body">
                         <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
-                            
-                        <li class="nav-item">
-                            <a class="nav-link active" aria-current="page" href="index.html">Menú principal</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="lugares.html">Lugares</a>
-                        </li>
-                        <li class="nav-item dropdown">
-                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                                Mostrar mas...
-                            </a>
-                            <ul class="dropdown-menu dropdown-menu-dark">
-                                <li><a class="dropdown-item" href="ciudad.html">Ciudad</a></li>
-                                <li><a class="dropdown-item" href="planes.html">Nuestros planes</a></li>
-                                <li>
-                                    <hr class="dropdown-divider">
-                                </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="index.html">Menú principal</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="lugares.html">Lugares</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                    aria-expanded="false">
+                                    Mostrar más...
+                                </a>
+                                <ul class="dropdown-menu dropdown-menu-dark">
+                                    <li><a class="dropdown-item" href="ciudad.html">Ciudad</a></li>
+                                    <li><a class="dropdown-item" href="planes.html">Nuestros planes</a></li>
+                                    <li>
+                                        <hr class="dropdown-divider">
+                                    </li>
                                     <li><a class="dropdown-item" href="contacto.html">Contacto</a></li>
-                            </ul>
-                        </li>
-                    </ul>
+                                </ul>
+                            </li>
+                        </ul>
                         <form class="d-flex mt-3" id="formbuscador" role="search">
-                            <input class="form-control me-2" id="item" type="search" placeholder="Buscar" aria-label="Buscar"/>
+                            <input class="form-control me-2" id="item" type="search" placeholder="Buscar"
+                                aria-label="Buscar" />
                             <button class="btn btn-primary" type="submit">Buscar</button>
                         </form>
                         <div class="lugarBotonOscuro">
@@ -72,67 +80,75 @@
             </div>
         </nav>
     </header>
-    
+
     <main>
-        
+
         <section class="hero">
             <figure>
-            <img src="images/logo.jpg"
-              alt="Emblema Carja"  
-             class="logo" />
-                       </figure>
-        <div class="hero-texto"><h1>Bienvenidos a Meridian</h1>
+                <img src="images/logo.jpg" alt="Emblema Carja" class="logo" />
+            </figure>
+            <div class="hero-texto">
+                <h1>Bienvenidos a Meridian</h1>
 
 
-            <h2>La gran capital Carja</h2>
-        <p>
-            La ciudad que contempla y venera al sol desde su salida hasta su caida
-        </p></div>
+                <h2>La gran capital Carja</h2>
+                <p>
+                    La ciudad que contempla y venera al sol desde su salida hasta su caida
+                </p>
+            </div>
         </section>
         <section>
-        <h2>¿Quienes somos?</h2>
-        <p>
-            Seguramente te has preguntado alguna vez quienes son aquellos que viven y dominan las tierras donde el sol resplandece e ilumina cada tramo de estas tierras.
-            con atuendos refinados, incluyendo yelmos encrestados con crestas emplumadas de colores radiantes. A su vez viven en estructuras tan <b>altas, duras y resistentes como un atronador.</b>...bien, ahora lo sabrás
-            <br />
-        </p>
-        <h2>Somos los Carja</h2>
-            <p>La civilización más avanzada y fuerte del solminio, provenimos del este contra de nuestra voluntad por tribus herejes de lo que fue varios ciclos atrás nuestra tierra natal.
-            quienes por envidia nos expulsaron debido a su temor porque nos estábamos convirtiendo en lo que somos hoy en día, con guía de nuestros reyes acompañados del sol erigimos Meridian donde estamos establecidos como imperio prospero.</p>
+            <h2>¿Quienes somos?</h2>
+            <p>
+                Seguramente te has preguntado alguna vez quienes son aquellos que viven y dominan las tierras donde el
+                sol resplandece e ilumina cada tramo de estas tierras.
+                con atuendos refinados, incluyendo yelmos encrestados con crestas enplumadas de colores radiantes.a su
+                vez viven en estructuras tan <b>altas, duras y resistentes como un atronador.</b>...bien, ahora lo
+                sabrás
+                <br />
+            </p>
+            <h2>Somos los Carja</h2>
+            <p>La civilizacion más avanzada y fuerte del solminio, provenimos del este contra de nuestra voluntad por
+                tribus herejes de lo que fue varios ciclos atras nuestra tierra natal.
+                quienes por envidia nos expulsaron debido a su temor porque nos estabamos convirtiendo en lo que somos
+                hoy en dia, con guia de nuestros reyes acompañados del sol erigimos Meridian donde estamos establecidos
+                como imperio prospero.</p>
         </section>
         <figure>
-            <img class="imagen" src="images/meridian.jpg" alt="Panoramica de la ciudad"/>
+            <img class="imagen" src="images/meridian.jpg" alt="Panoramica de la ciudad" />
         </figure>
         <section>
             <article>
-                    <h2>Refugio para forasteros</h2>
-                    <p>
-                        Que mejor lugar para escapar de los peligros del nuevo mundo y de lo alabantes impuros de las sombras que desde la meseta abrazadora del sol,
-                        Además no debes preocuparte del ascenso al paraíso Carja ya que contamos con una tecnología nunca antes vista <b>llamada ascensor</b> donde podrás subir con solo una palanca <b>sin esfuerzo.</b>
-                    </p>
+                <h2>Refugio para forasteros</h2>
+                <p>
+                    Que mejor lugar para escapar de los peligros del nuevo mundo y de lo alabantes impuros de las
+                    sombras que desde la meseta abrazadora del sol,
+                    Además no debes preocuparte del ascenso al paraiso Carja ya que contamos con una tecnolgia nunca
+                    antes vista <b>llamada ancensor</b> donde podras subir con solo una palanca <b>sin esfuerzo.</b>
+                </p>
 
 
-                </article>
+            </article>
 
-            </section>
+        </section>
 
         <section class="video-de-youtube">
             <h2>Un vistazo a la ciudad</h2>
-            <p>Para que puedas darte una idea de lo que te espera te dejamos un tour guiado por <b>la nora más famosa</b> en estas tierras</p>
-        <figure>  
-            <iframe width="560"
-                    height="315"
+            <p>Para que puedas darte una idea de lo que te espera te dejamos un tour guiado por <b>la nora más
+                    famosa</b> en estas tierras</p>
+            <figure>
+                <iframe width="560" height="315"
                     src="https://www.youtube.com/embed/Qsz6jnjTdkg?si=Ahsv_Q1Os_Bmdg1O&amp;start=208"
-                    title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    referrerpolicy="strict-origin-when-cross-origin"
-                    allowfullscreen
+                    title="YouTube video player" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen
                     style="justify-items: center;align-items: center;display: flex; margin-left: auto; margin-right: auto;">
-            </iframe>
-               <figcaption> Ve una muestra de Meridian!</figcaption>
+                </iframe>
+                <figcaption> Ve una muestra de Meridian!</figcaption>
             </figure>
         </section>
-        
-        <a href="#" class="volver" id="botonVolver">Volver al inicio</a>
+
+        <a href="#" class="volver" id="botonVolver">⬆</a>
 
     </main>
     <footer>
@@ -142,7 +158,10 @@
         <small> ® 2026 todos los derechos reservados</small>
 
     </footer>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
     <script src="js/main.js"></script>
 </body>
+
 </html>

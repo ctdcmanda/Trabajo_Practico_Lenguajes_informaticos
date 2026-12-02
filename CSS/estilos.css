@@ -1,17 +1,20 @@
-﻿:root{
+﻿:root {
     --color-primario: #000000be;
-    --color-secundario:#3347bd;
-    --color-texto:#fffbfb;
-    --color-terciario:#d88148;
-    --color-cuarto:#a7022011;
-    --color-quinto:#ffffff;
-    --color-sexto:#02b4e5;
-    --color-septimo:#f2ae35;
-    --fuente-principal:"Italiana", serif;
-    --fuente-cuerpo:"Oswald", sans serif;
-}/* Modo Oscuro *//* Se utiliza el html para que sea la prioriedad maxima*/
+    --color-secundario: #3347bd;
+    --color-texto: #fffbfb;
+    --color-terciario: #d88148;
+    --color-cuarto: #a7022011;
+    --color-quinto: #ffffff;
+    --color-sexto: #02b4e5;
+    --color-septimo: #f2ae35;
+    --fuente-principal: "Italiana", serif;
+    --fuente-cuerpo: "Oswald", sans serif;
+}
+
+/* Modo Oscuro */
+/* Se utiliza el html para que sea la prioriedad maxima*/
 html.modoOscuro body {
-    background-image:url(../images/imagen-oscurab.jpg);
+    background-image: url(../images/imagen-oscurab.jpg);
     background-position: center;
     background-repeat: no-repeat;
     background-position-x: left;
@@ -33,244 +36,294 @@ body {
     font-size: 16px;
     color: var(--color-primario);
     /* line-height: 1.6*/
-    max-width: 1170px; /*limitamos el ancho*/
-    margin: 0 auto; /*centramos horizontalmente*/
-    padding:  1rem 0 ;
-    background-image:url(../images/wallpaper3.jpg);
+    max-width: 1170px;
+    /*limitamos el ancho*/
+    margin: 0 auto;
+    /*centramos horizontalmente*/
+    padding: 1rem 0;
+    background-image: url(../images/wallpaper3.jpg);
     background-repeat: no-repeat;
-    background-size:cover;
-    background-position:center;
+    background-size: cover;
+    background-position: center;
     line-height: 1.5;
 }
-.pagina-planes{
-    background-image:url(../images/atronador.jpg);
+
+.pagina-planes {
+    background-image: url(../images/atronador.jpg);
     background-repeat: no-repeat;
-    background-size:cover;
-    background-position:center;
+    background-size: cover;
+    background-position: center;
 }
-h1{display:flex;
+
+h1 {
+    display: flex;
     flex-wrap: wrap;
     font-size: 2.4rem;
-    color:var(--color-quinto);
-    font-family:var(--fuente-cuerpo);
+    color: var(--color-quinto);
+    font-family: var(--fuente-cuerpo);
     flex: 1;
-    margin:0%;
-    
-    
-}
-h2{font-size: 2rem;
-   color:var(--color-texto)
+    margin: 0%;
+
 
 }
-h3{font-size: 1.23rem;
-   color:var(--color-texto)
+
+h2 {
+    font-size: 2rem;
+    color: var(--color-texto)
 }
-h5{font-size:1.6rem;
+
+h3 {
+    font-size: 1.23rem;
+    color: var(--color-texto)
 }
-p{
+
+h5 {
+    font-size: 1.6rem;
+}
+
+p {
     margin-bottom: 1rem;
-    color:var(--color-quinto);
-    font-family:var(--fuente-cuerpo);
-    font-size:1.6rem;
+    color: var(--color-quinto);
+    font-family: var(--fuente-cuerpo);
+    font-size: 1.6rem;
     font-weight: 600;
-    
+
 }
+
 /*HEADER*/
 
-       
-       
-           
 
 
 
-.logo{
+
+
+
+.logo {
     align-items: center;
-    width:200px;
-    height:200px;
+    width: 200px;
+    height: 200px;
     border-radius: 50%;
     gap: 2rem;
     flex-shrink: 0;
 }
-header h1, h2, h3 {
-    color:var(--color-quinto);
-    font-family:var(--fuente-cuerpo);
+
+header h1,
+h2,
+h3 {
+    color: var(--color-quinto);
+    font-family: var(--fuente-cuerpo);
 }
+
 /*navegacion*/
 nav ul {
     padding-block-start: 1.50rem;
-    list-style:none;/*le agrega simbolos o enumera de forma ordernada*/
-    display:flex;
-    gap:1.5rem;
-    font-size:1.2rem;
-    
+    list-style: none;
+    /*le agrega simbolos o enumera de forma ordernada*/
+    display: flex;
+    gap: 1.5rem;
+    font-size: 1.2rem;
+
 }
+
 nav a {
     color: var(--color-texto);
     text-decoration: none;
     font-weight: 600;
     color: var(--color-quinto);
-    font-family:var(--fuente-principal);
+    font-family: var(--fuente-principal);
 }
 
-nav a:hover{
-    color:var(--color-terciario);
-    text-decoration:none;
-}
-nav.redes{
-color: var(--color-texto);
-
+nav a:hover {
+    color: var(--color-terciario);
+    text-decoration: none;
 }
 
+nav.redes {
+    color: var(--color-texto);
+
+}
 
 
 
 
-a.volver{
+
+a.volver {
     display: none;
-    position: fixed;/* "fixed"fija el elemento en la pagina*/
-    top: 93%;left: 15.4%;/* posicion en altura dentro de la pagina*/
-    font-family:var(--fuente-cuerpo);
-    font-size: 1.23rem;
+    position: fixed;
+    /* "fixed"fija el elemento en la pagina*/
+    top: 86%;
+    left: 15.4%;
+    /* posicion en altura dentro de la pagina*/
+    font-family: var(--fuente-cuerpo);
+    font-size: 3.50rem;
     background-color: #3347bd;
-    padding: 1.4rem 3.75rem;
-    color:var(--color-quinto);
-    text-decoration:none;
-    border-radius: 45%;
-    border: 3px solid var(--color-septimo);/* le da color al contorno*/
-    z-index: 1000;/*se sobrepone a todo*/
+    padding: 0.7rem 1.90rem;
+    color: var(--color-quinto);
+    text-decoration: none;
+    border-radius: 60%;
+    border: 3px solid var(--color-septimo);
+    /* le da color al contorno*/
+    z-index: 1000;
+    /*se sobrepone a todo*/
+    transition: all 0.3s ease;
 
 
 
-   
 }
 
+a.volver:hover {
+    transform: translateY(-5px);
+}
 
 /*Main y secciones*/
 main {
     margin-bottom: auto;
-    background-color:#8a404028;
+    background-color: #8a404028;
     padding: 1rem 1.8rem;
     border-radius: 8px;
     margin-block-end: 2.8rem;
-    
-   
+
+
 }
 
 .personajes {
     text-align: center;
-    margin-bottom:3rem;
+    margin-bottom: 3rem;
     display: grid;
-    flex-wrap: wrap;/*lograr que los elementos salten  a la siguente fila ni hay espacio disponible*/
-    flex-direction:row;
+    flex-wrap: wrap;
+    /*lograr que los elementos salten  a la siguente fila ni hay espacio disponible*/
+    flex-direction: row;
     gap: 1rem 1rem;
-    justify-items:center;
+    justify-items: center;
     grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
     padding: 1rem 1.8rem;
     border-radius: 10px;
     font-size: 1.2rem;
 }
 
-article.personajes img{
-    display:grid;
+article.personajes img {
+    display: grid;
     width: 100%;
     height: 40%;
     object-fit: cover;
     border-radius: 8px;
     border: none;
-    margin:0 auto;
-    
+    margin: 0 auto;
+
 }
-.card{text-align:center;
-    color:var(--color-quinto);
-    background-color:var(--color-cuarto);
-    font-family:var(--fuente-principal);
+
+.card {
+    text-align: center;
+    color: var(--color-quinto);
+    background-color: var(--color-cuarto);
+    font-family: var(--fuente-principal);
 }
 
 
-form{color:var(--color-quinto);
-    font-size:1.3rem;
-    font-family:var(--fuente-principal);
-    font-weight:700;
-    align-items:center;
-    text-align:left;
-    display:grid;
-    grid-auto-columns:auto;
+form {
+    color: var(--color-quinto);
+    font-size: 1.3rem;
+    font-family: var(--fuente-principal);
+    font-weight: 700;
+    align-items: center;
+    text-align: left;
+    display: grid;
+    grid-auto-columns: auto;
     outline: none;
 }
-section{
-         margin-bottom:2rem;/* separa la seccion inferior de la caja de otras*/
-        padding-bottom:1.5rem;
-        border-bottom:5px solid var(--color-septimo);
-        justify-items:center;
-        border-radius:8px;
-        color:var(--color-cuarto);      
-}section.hero{
-       display: flex;
-       flex-wrap: wrap;
-       flex-direction: row;
-       align-items: center;
-       gap: 1rem;       
-       padding: 1.5rem;
-       border-bottom:5px solid var(--color-septimo);
-       border-radius: 8px;
-       margin-block-start: 7.5%;
-       margin-block-end:2.3rem;
-       background: linear-gradient(135deg,var(--color-secundario)60%, var(--color-septimo)100% );
+
+section {
+    margin-bottom: 2rem;
+    /* separa la seccion inferior de la caja de otras*/
+    padding-bottom: 1.5rem;
+    border-bottom: 5px solid var(--color-septimo);
+    justify-items: center;
+    border-radius: 8px;
+    color: var(--color-cuarto);
 }
+
+section.hero {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.5rem;
+    border-bottom: 5px solid var(--color-septimo);
+    border-radius: 8px;
+    margin-block-start: 7.5%;
+    margin-block-end: 2.3rem;
+    background: linear-gradient(135deg, var(--color-secundario)60%, var(--color-septimo)100%);
+}
+
 section.redesPieDePagina {
-        margin-bottom:none;
-        border-bottom:none;
+    margin-bottom: none;
+    border-bottom: none;
 
 
 }
-iframe{
+
+iframe {
     max-width: 100%;
     max-height: auto;
     width: 900px;
     height: 415px;
 
 }
+
 /*fooster*/
-footer{font-family:var(--fuente-cuerpo);
+footer {
+    font-family: var(--fuente-cuerpo);
     background-color: var(--color-cuarto);
     color: var(--color-texto);
     padding: 1.5rem;
-    margin-top:2rem;
-    text-align:center;
-    opacity:1;
-    filter:blur(0.5px)contrast(1)sepia(0.1)
-    
+    margin-top: 2rem;
+    text-align: center;
+    opacity: 1;
+    filter: blur(0.5px)contrast(1)sepia(0.1)
 }
-footer a{
-    color:var(--color-texto);
-    text-decoration:none;
+
+footer a {
+    color: var(--color-texto);
+    text-decoration: none;
 
 }
+
 /*figure(seccion pero de imagenes*/
-figure{display:grid;
-       grid-template-rows:repeat(auto-fit,minmax(200px,1fr));/* Crea tantas filas de mínimo 200px como entren en esos 600px */
-       gap:15px;
-       justify-items:center;
+figure {
+    display: grid;
+    grid-template-rows: repeat(auto-fit, minmax(200px, 1fr));
+    /* Crea tantas filas de mínimo 200px como entren en esos 600px */
+    gap: 15px;
+    justify-items: center;
 }
+
 /* ==========================================
    CORRECCIONES PARA EL CARRUSEL DE BOOTSTRAP
    ========================================== */
 
 /* 1. Desactivamos el Grid global de 'figure' solo para la galería */
 figure.galeria {
-    display: block !important; 
+    display: block !important;
     width: 100%;
-    max-width: 700px; /* Limitamos el ancho para que no se desparrame en pantallas grandes */
-    margin: 0 auto;   /* Lo centramos horizontalmente */
-    border-radius: 8px; /* Mantenemos tus esquinas redondeadas */
+    max-width: 700px;
+    /* Limitamos el ancho para que no se desparrame en pantallas grandes */
+    margin: 0 auto;
+    /* Lo centramos horizontalmente */
+    border-radius: 8px;
+    /* Mantenemos tus esquinas redondeadas */
 }
 
 /* 2. Forzamos a las imágenes del carrusel a medir lo mismo sin estiramientos raros */
 #galeria .carousel-item img {
-    width: 100% !important;   /* Ocupa el 100% del contenedor de la galería */
-    height: 500px !important;  /* Fijamos una altura uniforme para todas las fotos */
-    object-fit: cover;         /* Evita el estiramiento y recorta la imagen limpiamente */
-    border-radius: 8px;        /* Mantenemos tus esquinas redondeadas */
+    width: 100% !important;
+    /* Ocupa el 100% del contenedor de la galería */
+    height: 500px !important;
+    /* Fijamos una altura uniforme para todas las fotos */
+    object-fit: cover;
+    /* Evita el estiramiento y recorta la imagen limpiamente */
+    border-radius: 8px;
+    /* Mantenemos tus esquinas redondeadas */
 }
 
 /* 3. Ajuste opcional: Centramos los puntitos indicadores de Bootstrap */
@@ -278,48 +331,58 @@ figure.galeria {
     margin-bottom: 1rem !important;
 }
 
-   
 
-figure img{
-    max-width:100%;
-    width:1050px;
-    height:880px;
-    text-align:center;
-    object-fit:cover;/*recorto pero mantengo las propociones*/
-    border-radius:8px;/*redondeo las esquinas*/
+
+figure img {
+    max-width: 100%;
+    width: 1050px;
+    height: 880px;
+    text-align: center;
+    object-fit: cover;
+    /*recorto pero mantengo las propociones*/
+    border-radius: 8px;
+    /*redondeo las esquinas*/
     border: 5px solid var(--color-primario);
 }
-figcaption{    
-    color:var(--color-quinto);
-    text-align:center;
-    font-weight: bolder;/*cambia el grosor del texto*/
-    font-style:italic;
-    margin-bottom:1.5px;
+
+figcaption {
+    color: var(--color-quinto);
+    text-align: center;
+    font-weight: bolder;
+    /*cambia el grosor del texto*/
+    font-style: italic;
+    margin-bottom: 1.5px;
 }
+
 /* hover para cuando el usuario mantiene o pasa el cursor sobre el elemento*/
-a:hover{
-    color:var(--color-terciario);
+a:hover {
+    color: var(--color-terciario);
+        transition: all 0.3s ease;
+
 
 }
 
 .imagen {
     max-width: 100%;
     height: auto;
-    text-align:center;
+    text-align: center;
 
 }
+
 .lugares {
-    width:600px;
-    height:500px;
+    width: 600px;
+    height: 500px;
 }
+
 .planes {
-    width:100%;
-    height:auto;
+    width: 100%;
+    height: auto;
     display: flex;
     flex-wrap: wrap;
     gap: 2rem;
     justify-content: center;
 }
+
 .planes img {
     width: 300px;
     height: 300px;
@@ -328,26 +391,31 @@ a:hover{
     border: 5px solid var(--color-texto);
     margin: 0 auto;
 }
-.producto {display: flex;
+
+.producto {
+    display: flex;
     flex-direction: column;
-    margin-bottom:3rem; /* salteado */
+    margin-bottom: 3rem;
+    /* salteado */
     color: var(--color-quinto);
     padding: 1rem;
-    align-items:stretch;
+    align-items: stretch;
     text-align: left;
     border-radius: 10px;
-    border:0.2rem var(--color-septimo) solid,ridge;
-    width:350px;
+    border: 0.2rem var(--color-septimo) solid, ridge;
+    width: 350px;
     background-color: #00000030;
 }
+
 .producto ul {
-font-size: 1.8rem;
-list-style-type:decimal;
+    font-size: 1.8rem;
+    list-style-type: decimal;
 
 }
+
 .precio {
     margin-top: auto;
-    background: linear-gradient(350deg,rgb(128, 87, 0) 50%, var(--color-septimo)100% );
+    background: linear-gradient(350deg, rgb(128, 87, 0) 50%, var(--color-septimo)100%);
     border-radius: 10px;
     padding: 0.5rem;
 }
@@ -355,40 +423,62 @@ list-style-type:decimal;
 .plan {
     font-size: 1.8rem;
 }
-button{
+
+button {
     font-size: larger;
     font-weight: 800;
     color: var(--color-quinto);
     background-color: var(--color-septimo);
-    border-bottom:var(--color-sexto) solid;
+    border-bottom: var(--color-sexto) solid;
     border-radius: 5%;
     transition: 1.5s ease;
 }
-button:hover{
-  border-color: var(--color-sexto);
+
+button:hover {
+    border-color: var(--color-sexto);
 
 }
-input{background-position-x: left;
-border-color: #fa6501;
-transition: all 1.5s;
-outline-style:var(--color-cuarto);
+
+input {
+    background-position-x: left;
+    border-color: #fa6501;
+    transition: all 1.5s;
+    outline-style: var(--color-cuarto);
 
 }
+
 input:hover {
-  border-color: #0d00fd;
+    border-color: #0d00fd;
 
 }
+
 input:focus {
     border-color: #3b82f6;
-  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.25);
-
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.25);
+    
 }
-select{
+
+select {
     border-color: #d88148;
+
+}
+select:focus {
+    border-color: #d88148;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.25);
+    outline: none;
+}
+select:hover {
+    border-color: #0d00fd;
+
 }
 
+select:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.25);
+}
 
-.verMas { /* pertenece al boton de ver mas*/
+.verMas {
+    /* pertenece al boton de ver mas*/
     display: flex;
     margin: 0 auto;
     align-items: center;
@@ -396,16 +486,18 @@ select{
     gap: 1rem;
     flex-wrap: wrap;
     flex-direction: column;
-    
-    
+
+
 }
-#verMasBoton{
+
+#verMasBoton {
     background-color: var(--color-secundario);
     padding-inline: 3.5rem;
     font-family: var(--fuente-principal);
     font-size: 1.5rem;
     border-radius: 11%;
-    border: 3px solid var(--color-septimo);/* le da color al contorno*/
+    border: 3px solid var(--color-septimo);
+    /* le da color al contorno*/
 
 }
 

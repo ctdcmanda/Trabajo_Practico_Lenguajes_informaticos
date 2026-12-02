@@ -1,10 +1,11 @@
 <!DOCTYPE html>
 <html lang="es" xmlns="http://www.w3.org/1999/xhtml">
+
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1.0">
     <title>Meridian - Planes</title>
-    
+
     <script>
         if (localStorage.getItem("modo") === "oscuro") {
             document.documentElement.classList.add("modoOscuro");
@@ -13,10 +14,13 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-    <link href="https://fonts.googleapis.com/css2?family=Italiana&family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Italiana&family=Oswald:wght@200..700&display=swap"
+        rel="stylesheet">
 
-        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" rel="stylesheet"
+        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
 
     <link rel="stylesheet" href="CSS/estilos.css" />
 
@@ -24,44 +28,49 @@
 
 <body class="pagina-planes">
 
-    <header> 
+    <header>
 
-                <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
             <div class="container-fluid">
                 <a class="navbar-brand" href="#">Visita Meridian</a>
-                    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasDarkNavbar" aria-controls="offcanvasDarkNavbar" aria-label="Toggle navigation">
+                <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas"
+                    data-bs-target="#offcanvasDarkNavbar" aria-controls="offcanvasDarkNavbar"
+                    aria-label="Toggle navigation">
                     <span class="navbar-toggler-icon"></span>
-                    </button>
-                <div class="offcanvas offcanvas-end text-bg-dark" tabindex="-1" id="offcanvasDarkNavbar" >
+                </button>
+                <div class="offcanvas offcanvas-end text-bg-dark" tabindex="-1" id="offcanvasDarkNavbar">
                     <div class="offcanvas-header">
                         <h5 class="offcanvas-title" id="offcanvasDarkNavbarLabel">Descubre más</h5>
-                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"
+                            aria-label="Close"></button>
                     </div>
                     <div class="offcanvas-body">
                         <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
-                            
-                        <li class="nav-item">
-                            <a class="nav-link active" aria-current="page" href="index.html">Menu principal</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="lugares.html">Lugares</a>
-                        </li>
-                        <li class="nav-item dropdown">
-                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                                Mostrar mas...
-                            </a>
-                            <ul class="dropdown-menu dropdown-menu-dark">
-                                <li><a class="dropdown-item" href="ciudad.html">Ciudad</a></li>
-                                <li><a class="dropdown-item" href="planes.html">Nuestros planes</a></li>
-                                <li>
-                                    <hr class="dropdown-divider">
-                                </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="index.html">Menú principal</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="lugares.html">Lugares</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                    aria-expanded="false">
+                                    Mostrar más...
+                                </a>
+                                <ul class="dropdown-menu dropdown-menu-dark">
+                                    <li><a class="dropdown-item" href="ciudad.html">Ciudad</a></li>
+                                    <li><a class="dropdown-item" href="planes.html">Nuestros planes</a></li>
+                                    <li>
+                                        <hr class="dropdown-divider">
+                                    </li>
                                     <li><a class="dropdown-item" href="contacto.html">Contacto</a></li>
-                            </ul>
-                        </li>
-                    </ul>
+                                </ul>
+                            </li>
+                        </ul>
                         <form class="d-flex mt-3" id="formbuscador" role="search">
-                            <input class="form-control me-2" id="item" type="search" placeholder="Buscar" aria-label="Search"/>
+                            <input class="form-control me-2" id="item" type="search" placeholder="Buscar"
+                                aria-label="Search" />
                             <button class="btn btn-primary" type="submit">Buscar</button>
                         </form>
                         <div class="lugarBotonOscuro">
@@ -75,80 +84,87 @@
 
     <main>
         <section class="hero">
-        <figure>
-            <img src="images/logo.jpg" alt="Emblema Carja" title="Emblema de Meridian"
-              
-                 class="logo"/>
-        </figure>
-        <h1>Nuestros planes</h1>
+            <figure>
+                <img src="images/logo.jpg" alt="Emblema Carja" title="Emblema de Meridian" class="logo" />
+            </figure>
+            <h1>Nuestros planes</h1>
         </section>
         <h2>Conoce nuestros mejores planes</h2>
         <br />
 
         <section class="planes">
-                <article class="producto">
+            <article class="producto">
                 <h3 class="plan">Plan Cuellilargo</h3>
-                <img src="images/cuellilargo.jpg" alt="imagen de un plan" title="Imagen de un plan" class="plan"/>
+                <img src="images/cuellilargo.jpg" alt="imagen de un plan" title="Imagen de un plan" class="plan" />
 
                 <h3 class="plan"><b>Con este plan, podrás disfrutar de</b>:</h3>
-           <ul><li> Estadía por tres soles en aldea de Meridian</li>
-               <li> Acceso a áreas permitidas</li>
-                 </ul>
+                <ul>
+                    <li> Estadia por tres soles en aldea de meridian</li>
+                    <li> Acceso a areas permitidas</li>
+                </ul>
                 <p class="precio">1200 Esquirlas</p>
-                  <a href="#" class="w-100 btn btn-primary" >Obtenlo!</a>
+                <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#staticBackdrop"
+                    data-plan="Cuellilargo" data-precio="1200" data-imagen="images/cuellilargo.jpg">Obtenlo!</button>
             </article>
 
             <article class="producto">
                 <h3 class="plan">Plan Patas largas</h3>
-             <img src="images/pataslargas.jpg" alt="imagen de un plan" title="Imagen de un plan" class="plan"/>
+                <img src="images/pataslargas.jpg" alt="imagen de un plan" title="Imagen de un plan" class="plan" />
 
-              <h3 class="plan"><b>Con este plan, podrás disfrutar de</b>:</h3>
-               <ul><li> Estadía por 6 soles en aldea de Meridian</li>
-                   <li> Acceso a áreas permitidas</li>
-                   <li> Tour guiado por la ciudad de Meridian</li>
-               </ul>
-                 
+                <h3 class="plan"><b>Con este plan, podrás disfrutar de</b>:</h3>
+                <ul>
+                    <li> Estadia por 6 soles en aldea de meridian</li>
+                    <li> Acceso a areas permitidas</li>
+                    <li> Tour guiado por la ciudad de meridian</li>
+                </ul>
+
                 <p class="precio">3000 Esquirlas</p>
-                  <a href="#" class="w-100 container btn btn-primary mt-0">Obtenlo!</a>
+                <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#staticBackdrop"
+                    data-plan="Pataslargas" data-precio="3000" data-imagen="images/pataslargas.jpg"="">Obtenlo!</button>
 
             </article>
 
             <article class="producto">
                 <h3 class="plan">Plan Tormenta</h3>
-          <img src="images/tormenta.jpg" alt="imagen de un plan" title="Imagen de un plan" class="plan"/>
+                <img src="images/tormenta.jpg" alt="imagen de un plan" title="Imagen de un plan" class="plan" />
 
                 <h3 class="plan"><b>Con este plan, podrás disfrutar de</b>:</h3>
-               <ul><li> Estadía por 12 soles en aldea de Meridian.</li>
-                   <li> Acceso a áreas permitidas.</li>
-                   <li> Tour guiado por la ciudad de Meridian.</li>
-                   <li> Caza libre acompañado de cazadores expertos.</li> 
+                <ul>
+                    <li> Estadia por 12 soles en aldea de meridian.</li>
+                    <li> Acceso a areas permitidas.</li>
+                    <li> Tour guiado por la ciudad de meridian.</li>
+                    <li> Caza libre acompañado de cazadores expertos.</li>
                 </ul>
-                
-              
+
+
                 <p class="precio">5000 Esquirlas</p>
-                  <a href="#" class="container btn btn-primary">Obtenlo!</a>
+                <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#staticBackdrop"
+                    data-plan="Tormenta" data-precio="5000" data-imagen="images/tormenta.jpg">Obtenlo!</button>
             </article>
 
             <article class="producto">
                 <h3 class="plan">Plan Atronador</h3>
-                    <img src="images/atronador-(2).jpg" alt="imagen de un plan" title="Imagen de un plan" class="plan"/>
-                    <h3 class="plan"><b>Con este plan, podrás disfrutar de:</b></h3>
-              <ul><li>  Estadía por 24 soles en el centro de Meridian.</li>
-                  <li>  Acceso a áreas permitidas.</li>
-                  <li>  Tour guiado por la ciudad de Meridian.</li>
-                  <li>  Caza libre acompañado de cazadores expertos.</li>
-                  <li>  Escolta carja para tu seguridad.</li>
-                  <li>  Acceso al palacio del rey sol Avad.</li>
+                <img src="images/atronador-(2).jpg" alt="imagen de un plan" title="Imagen de un plan" class="plan" />
+                <h3 class="plan"><b>Con este plan, podrás disfrutar de:</b></h3>
+                <ul>
+                    <li> Estadia por 24 soles en el centro de meridian.</li>
+                    <li> Acceso a areas permitidas.</li>
+                    <li> Tour guiado por la ciudad de meridian.</li>
+                    <li> Caza libre acompañado de cazadores expertos.</li>
+                    <li> Escolta carja para tu seguridad.</li>
+                    <li> Acceso al palacio del rey sol Avad.</li>
                 </ul>
                 <p class="precio">12000 Esquirlas</p>
-                   <button class="container btn btn-primary">Obtenlo!</button>
+                <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#staticBackdrop"
+                    data-plan="Atronador" data-precio="12000" data-imagen="images/atronador-(2).jpg">Obtenlo!</button>
+
             </article>
         </section>
 
         <aside>
 
         </aside>
-     <a href="#" class="volver" id="botonVolver">Volver al inicio</a>
+     <a href="#" class="volver" id="botonVolver">⬆</a>
 
     </main>
 
@@ -160,7 +176,65 @@
         <small> ® 2026 todos los derechos reservados</small>
 
     </footer>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <div class="modal fade" id="staticBackdrop" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1"
+        aria-labelledby="staticBackdropLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content bg-dark">
+                <div class="modal-header">
+                    <h2 class="modal-title fs-5" id="staticBackdropLabel">Ya casi,agarra tu bolso!</h2>
+                    <button type="button" class="btn-close bg-white" data-bs-dismiss="modal"
+                        aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-center">
+                    <img id="imagenPlan" src="" alt="Plan seleccionado" class="img-fluid rounded">
+                    <p id="textoPlan"></p>
+
+                    <p>
+                        Precio final:
+                        <span id="precioPlan"></span>
+                        esquirlas
+                    </p>
+
+
+
+                </div>
+                <div class="modal-footer">
+                    <strong class="text-warning">No podrá arrepentirse después de la compra</strong>
+
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                    <button type="button" class="btn btn-primary" data-bs-dismiss="modal" data-bs-target="#modalExito"
+                        data-bs-toggle="modal">Comprar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="modal fade" id="modalExito" aria-hidden="true" aria-labelledby="exampleModalToggleLabel2" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content bg-dark">
+                <div class="modal-header">
+                    <h2 class="modal-title fs-5" id="exampleModalToggleLabel2">Muchas gracias por elegir Meridian</h2>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body text-light">
+                    <img src="images/diosa.jpg" alt="portada de compra" class="img-fluid rounded">
+                    <p>Los Carjas estamos muy agradecidos por su compra.</p>
+                    <p>Es una bendición del Sol contar contigo ☀️</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-primary" data-bs-dismiss="modal">A Meridian!</button>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
     <script src="js/main.js"></script>
 </body>
+
 </html>

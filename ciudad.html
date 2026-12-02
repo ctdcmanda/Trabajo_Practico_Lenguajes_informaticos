@@ -1,222 +1,248 @@
 ﻿<!DOCTYPE html>
 <html lang="es" xmlns="http://www.w3.org/1999/xhtml">
+
 <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1.0">
-    <title>Meridian - Ciudad</title>
-    
-      <script>
-        if (localStorage.getItem("modo") === "oscuro") {
-            document.documentElement.classList.add("modoOscuro");
-        }
-    </script>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Meridian - Ciudad</title>
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-    <link href="https://fonts.googleapis.com/css2?family=Italiana&family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+  <script>
+    if (localStorage.getItem("modo") === "oscuro") {
+      document.documentElement.classList.add("modoOscuro");
+    }
+  </script>
 
-        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Italiana&family=Oswald:wght@200..700&display=swap"
+    rel="stylesheet">
 
-    <link rel="stylesheet" href="CSS/estilos.css" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" rel="stylesheet"
+    integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+
+  <link rel="stylesheet" href="CSS/estilos.css" />
 
 </head>
+
 <body>
-    <header>
-       
+  <header>
 
-              <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
-            <div class="container-fluid">
-                <a class="navbar-brand" href="#">Visita Meridian</a>
-                    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasDarkNavbar" aria-controls="offcanvasDarkNavbar" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                    </button>
-                <div class="offcanvas offcanvas-end text-bg-dark" tabindex="-1" id="offcanvasDarkNavbar" >
-                    <div class="offcanvas-header">
-                        <h5 class="offcanvas-title" id="offcanvasDarkNavbarLabel">Descubre más</h5>
-                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
-                    </div>
-                    <div class="offcanvas-body">
-                        <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
-                            
-                        <li class="nav-item">
-                            <a class="nav-link active" aria-current="page" href="index.html">Menú principal</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="lugares.html">Lugares</a>
-                        </li>
-                        <li class="nav-item dropdown">
-                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                                Mostrar mas...
-                            </a>
-                            <ul class="dropdown-menu dropdown-menu-dark">
-                                <li><a class="dropdown-item" href="ciudad.html">Ciudad</a></li>
-                                <li><a class="dropdown-item" href="planes.html">Nuestros planes</a></li>
-                                <li>
-                                    <hr class="dropdown-divider">
-                                </li>
-                                    <li><a class="dropdown-item" href="contacto.html">Contacto</a></li>
-                            </ul>
-                        </li>
-                    </ul>
-                        <form class="d-flex mt-3" id="formbuscador" role="search">
-                            <input class="form-control me-2" id="item" type="search" placeholder="Buscar" aria-label="Search"/>
-                            <button class="btn btn-primary" type="submit">Buscar</button>
-                        </form>
-                        <div class="lugarBotonOscuro">
-                            <button type="button" class=" btn btn-outline-primary" id="botonOscurecer">☀️</button>
-                        </div>
-                    </div>
-                </div>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">Visita Meridian</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasDarkNavbar"
+          aria-controls="offcanvasDarkNavbar" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="offcanvas offcanvas-end text-bg-dark" tabindex="-1" id="offcanvasDarkNavbar">
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasDarkNavbarLabel">Descubre más</h5>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"
+              aria-label="Close"></button>
+          </div>
+          <div class="offcanvas-body">
+            <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="index.html">Menú principal</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="lugares.html">Lugares</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+                  Mostrar más...
+                </a>
+                <ul class="dropdown-menu dropdown-menu-dark">
+                  <li><a class="dropdown-item" href="ciudad.html">Ciudad</a></li>
+                  <li><a class="dropdown-item" href="planes.html">Nuestros planes</a></li>
+                  <li>
+                    <hr class="dropdown-divider">
+                  </li>
+                  <li><a class="dropdown-item" href="contacto.html">Contacto</a></li>
+                </ul>
+              </li>
+            </ul>
+            <form class="d-flex mt-3" id="formbuscador" role="search">
+              <input class="form-control me-2" id="item" type="search" placeholder="Buscar" aria-label="Search" />
+              <button class="btn btn-primary" type="submit">Buscar</button>
+            </form>
+            <div class="lugarBotonOscuro">
+              <button type="button" class=" btn btn-outline-primary" id="botonOscurecer">☀️</button>
             </div>
-        </nav>
+          </div>
+        </div>
+      </div>
+    </nav>
 
-    </header>
-    <br>
-    <main><section class="hero">
+  </header>
+  <br>
+  <main>
+    <section class="hero">
+      <figure>
+        <img class="logo" src="images/logo.jpg" alt="Emblema Carja" title="Emblema de Meridian" />
+      </figure>
+      <h1>Conoce un poco de nosotros</h1>
+    </section>
+    <section id="historia">
+      <h2>Conoce Meridian</h2>
+      <br />
+      <div class="imagen">
+        <h3>Una historia breve</h3>
+        <p>
+          Meridian antes concebida como tal era nacio por medio de visiones por nuestro primer rey sol, <b>El rey
+            Avaraman</b>, quien en su sabidura y siguiendo al sol como su norte mientras se enfrentaba a tribus de
+          salvajes se topo a los lejos con una torre en forma espiral lo cual hoy es nuestro santuario.
+          Nuestro rey erigio en la meseta alrededor lo que hoy es el gran imperio Carja.<br />
+          Meridian sufrio un periodo de sombras perpetrado por nuestro anterior rey sol y padre de Avad, Jiran, quien en
+          su desesperacion en calmar a las maquinas realizo sacrificios e incursiones en territoios tribales a traves de
+          las incursiones rojas. Un momento de oscuridad superado gracias a la valentia del primcipe Avad y sus
+          mercenarios Oseram quienes disputaron una gran lucha en la ciudad el cual acabo con el reinado del rey sol
+          loco y cosangrandolo como <b>Avad, el nuevo rey sol.</b> <br />
+          Desde la llegada de Avad Meridian prospera con el acompañamiento de la luz respladeciente del sol.
+        </p>
+        <br />
         <figure>
-            <img class="logo" src="images/logo.jpg" alt="Emblema Carja" title="Emblema de Meridian"
-               
-                 />
+          <img class="imagen" src="images/ciudad.jpg" alt="Vista aerea de Meridian" title="Vista aerea del centro" />
         </figure>
-        <h1>Conoce un poco de nosotros</h1>
-        </section>
-        <section id="historia">
-            <h2>Conoce Meridian</h2>
-            <br />
-            <div class="imagen">
-                <h3>Una historia breve</h3>
-                <p>
-                    Meridian antes concebida como tal era nació por medio de visiones por nuestro primer rey sol, <b>El rey Avaraman</b>, quien en su sabiduría y siguiendo al sol como su norte mientras se enfrentaba a tribus de salvajes se topo a los lejos con una torre en forma espiral lo cual hoy es nuestro santuario.
-                    Nuestro rey erigio en la meseta alrededor lo que hoy es el gran imperio Carja.<br />
-                    Meridian sufrió un periodo de sombras perpetrado por nuestro anterior rey sol y padre de Avad, Jiran, quien en su desesperación en calmar a las maquinas realizo sacrificios e incursiones en territorios tribales a través de las incursiones rojas. Un momento de oscuridad superado gracias a la valentía del príncipe Avad y sus mercenarios Oseram quienes disputaron una gran lucha en la ciudad el cual acabo con el reinado del rey sol loco y consagrándolo como <b>Avad, el nuevo rey sol.</b> <br />
-                    Desde la llegada de Avad Meridian prospera con el acompañamiento de la luz resplandeciente del sol.
-                </p>
-                <br />
-                <figure>
-                    <img class="imagen" src="images/ciudad.jpg" alt="Vista aerea de Meridian"
-                         title="Vista aerea del centro" />
-                </figure>
 
+      </div>
+      <h2>Figuras destacadas </h2>
+      <article class="personajes">
+        <div class="row row-cols-1 row-cols-md-3 g-4">
+          <div class="col">
+            <div class="card h-100">
+              <img src="images/Avad.webp" alt="Avad">
+              <div class="card-body">
+                <h5 class="card-title">Avad</h5>
+                <p class="card-text">El rey libertador que rige actualmente Meridian y a todos los carjas de estas
+                  prosperas tierras, Quien con coraje y ayuda de los Oseram nos libero de la tiranía de Jiran.</p>
+              </div>
             </div>
-                     <h2>Figuras destacadas </h2>
-<article class="personajes">
-          <div class="row row-cols-1 row-cols-md-3 g-4">
-  <div class="col">
-    <div class="card h-100">
-      <img src="images/Avad.webp" alt="Avad">
-      <div class="card-body">
-        <h5 class="card-title">Avad</h5>
-        <p class="card-text">El rey libertador que rige actualmente Meridian y a todos los carjas de estas prosperas tierras, Quien con coraje y ayuda de los Oseram nos libero de la tiranía de Jiran.</p>
-      </div>
-    </div>
-  </div>
-  <div class="col">
-    <div class="card h-100">
-      <img src="images/erend.webp" alt="Erend">
-      <div class="card-body">
-        <h5 class="card-title">Erend</h5>
-        <p class="card-text">Antiguo segundo al mando y actualmente capitán de la vanguardia quien con su hermana Ersa y sus leales guerreros ayudaron en la liberación de Meridian, por supuesto presidido de nuestro legitimo rey sol.</p>
-      </div>
-    </div>
-  </div>
-  <div class="col">
-    <div class="card h-100">
-      <img src="images/aloy.jpg" id="aloy" alt="Aloy">
-      <div class="card-body">
-        <h5 class="card-title">Aloy</h5>
-        <p class="card-text">Salvadora nora de Meridian de las garras del mundo antiguo que busco acabar con todo.</p>
-      </div>
-    </div>
-  </div>
-</div>
-        </article>
+          </div>
+          <div class="col">
+            <div class="card h-100">
+              <img src="images/erend.webp" alt="Erend">
+              <div class="card-body">
+                <h5 class="card-title">Erend</h5>
+                <p class="card-text">Antiguo segundo al mando y actualmente capitán de la vanguardia quien con su
+                  hermana Ersa y sus leales guerreros ayudaron en la liberación de Meridian, por supuesto presidido de
+                  nuestro legitimo rey sol.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card h-100">
+              <img src="images/aloy.jpg" id="aloy" alt="Aloy">
+              <div class="card-body">
+                <h5 class="card-title">Aloy</h5>
+                <p class="card-text">Salvadora nora de Meridian de las garras del mundo antiguo que busco acabar con
+                  todo.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
 
-        </section>
+    </section>
 
 
-        <section id="Caracteristicas">
-            <h2>Características</h2>
-                <h3>Detalles de la ciudad</h3>
-                <p>
-                    Majestuosa por donde se la vea, reluciéndose desde lo alto de una meseta con imponentes estructuras de piedra, madera, bronce vistosas de un estilo arquitectónico que los antiguos le llamarían greco-romano, cuenta con el palacio real donde reside el rey sol, sus comandantes como sus fieles seguidores el cual se encuentra ubicado en la zona norte.<br />
-                    Templos para adorar al sol y pedirle consejo, la logia de cazadores donde se encuentran los hombres, mujeres más fuertes y habilidosos en la caza de maquinas salvajes legendarias<br />
-                    Un mercado central donde se consiguen una variedad de objetos locales como exóticos provenientes de los comerciantes de las tierras lejanas<br />
-                    Se estima que debe tener un tamaño aproximado de 600 metros situado a una altura de 110 desde la base.
-                </p>
-                <figure>
-                <img src="images/mercado.jpg" alt="Mercado"
-                     title="Mercado de Meridian"                    
-                      class="imagen"
- />
-                     </figure>
+    <section id="Caracteristicas">
+      <h2>Características</h2>
+      <h3>Detalles de la ciudad</h3>
+      <p>
+        Majestuosa por donde se la vea, reluciendose desde lo alto de una meseta con imponentes estructuras de piedra,
+        madera, bronce vistosas de un estilo arquitectonico que los antiguos le llamarian greco-romano, cuenta con el
+        palacio real donde reside el rey sol, sus comandandtes como sus fieles seguidores el cual se encuentra ubicado
+        en la zona norte.<br />
+        Templos para adorar al sol y pedirle consejo, la logia de cazadores donde se encuentran los hombres, mujeres más
+        fuertes y habilidosos en la caza de maquinas salvajes legendarias<br />
+        Un mercado central donde se consiguen una variedad de objetos locasles como exoticos provenientes de los
+        comerciantes de las tierras lejanas<br />
+        Se estima que debe tener un tamaño aproximado de 600 metros situado a una altura de 110 desde la base.
+      </p>
+      <figure>
+        <img src="images/mercado.jpg" alt="Mercado" title="Mercado de Meridian" class="imagen" />
+      </figure>
 
 
 
-        </section>
-        <section>
-            <h2>Otras imágenes para su deleite</h2>
-              <figure class="galeria">
-                    <div id="galeria" class="carousel slide" data-bs-ride="carousel">
-  <div class="galeria">
-    <button type="button" data-bs-target="#galeria" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
-    <button type="button" data-bs-target="#galeria" data-bs-slide-to="1" aria-label="Slide 2"></button>
-    <button type="button" data-bs-target="#galeria" data-bs-slide-to="2" aria-label="Slide 3"></button>
-  </div>
-  <div class="carousel-inner">
-    <div class="carousel-item active">
-      <img src="images/atronador.jpg" class="d-block w-100" alt="maquina salvaje atronador" title="atronador">
-    </div>
-    <div class="carousel-item">
-      <img src="images/puente.jpg" class="d-block w-100" alt="puente lezadizo" title="puente lezadizo">
-    </div>
-    <div class="carousel-item">
-      <img src="images/desierto.jpg" class="d-block w-100" alt="meseta del desierto" title="meseta del desierto">
-    </div>
-  </div>
-  <button class="carousel-control-prev" type="button" data-bs-target="#galeria" data-bs-slide="prev">
-    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-    <span class="visually-hidden">Previous</span>
-  </button>
-  <button class="carousel-control-next" type="button" data-bs-target="#galeria" data-bs-slide="next">
-    <span class="carousel-control-next-icon" aria-hidden="true"></span>
-    <span class="visually-hidden">Next</span></button></div>
-                     <figure><figcaption>Más imagenes de Meridian y del solinio </figcaption></figure>
-          </figure>
-                
-        </section>
+    </section>
+    <section>
+      <h2>Otras imágenes para su deleite</h2>
+      <figure class="galeria">
+        <div id="galeria" class="carousel slide" data-bs-ride="carousel">
+          <div class="galeria">
+            <button type="button" data-bs-target="#galeria" data-bs-slide-to="0" class="active" aria-current="true"
+              aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#galeria" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#galeria" data-bs-slide-to="2" aria-label="Slide 3"></button>
+          </div>
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img src="images/atronador.jpg" class="d-block w-100" alt="maquina salvaje atronador" title="atronador">
+            </div>
+            <div class="carousel-item">
+              <img src="images/puente.jpg" class="d-block w-100" alt="puente lezadizo" title="puente lezadizo">
+            </div>
+            <div class="carousel-item">
+              <img src="images/desierto.jpg" class="d-block w-100" alt="meseta del desierto"
+                title="meseta del desierto">
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#galeria" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#galeria" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span></button>
+        </div>
+        <figure>
+          <figcaption>Más imagenes de Meridian y del solinio </figcaption>
+        </figure>
+      </figure>
 
-        <section class="verMas" id="verMas">
-          <h2>En resumen</h2>
-          <p id="textoBotonVerMas" class="textoOculto">
-            Como vio Meridian es una gran ciudad con una historia muy
-            interesante dentro de la tribu Carja desde el Rey Avaram hasta el
-            Rey Avad el pueblo atravesó grandes guerras, en la actualidad
-            cuenta con una muy buena arquitectura y una buena organización donde
-            el mercado puede satisfacer tus necesidades. También cuenta con una
-            gran cantidad de actividades que puedes averiguar yendo a la
-            sección de lugares.
-          </p>
+    </section>
 
-          <button type="button" class=" btn btn-outline-primary" id="verMasBoton">Ver Más</button>
-          
-          
-        </section>
+    <section class="verMas" id="verMas">
+      <h2>En resumen</h2>
+      <p id="textoBotonVerMas" class="textoOculto">
+        Como vio Meridian es una gran ciudad con una historia muy
+        interesante dentro de la tribu Carja desde el Rey Avaram hasta el
+        Rey Avad el pueblo atravesó grandes guerras, en la actualidad
+        cuenta con una muy buena arquitectura y una buena organización donde
+        el mercado puede satisfacer tus necesidades. También cuenta con una
+        gran cantidad de actividades que puedes averiguar yendo a la
+        sección de lugares.
+      </p>
 
-        
+      <button type="button" class=" btn btn-outline-primary" id="verMasBoton">Ver Más</button>
 
-     <a href="#" class="volver" id="botonVolver">Volver al inicio</a>
 
-    </main>
-    <footer>
-        <address>
-            <a href="mailto:dario_x_2009@hotmail.com">Contacto de email</a>
-        </address>
+    </section>
 
-        <small> ® 2026 todos los derechos reservados</small>
 
-    </footer>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
-    <script src="js/main.js"></script>
+
+    <a href="#" class="volver" id="botonVolver">⬆</a>
+
+  </main>
+  <footer>
+    <address>
+      <a href="mailto:dario_x_2009@hotmail.com">Contacto de email</a>
+    </address>
+
+    <small> ® 2026 todos los derechos reservados</small>
+
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+  <script src="js/main.js"></script>
 </body>
+
 </html>
